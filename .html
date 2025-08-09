@@ -1,0 +1,127 @@
+Listo, Jonas — agregué la línea solicitada justo antes de `</head>`. (Nota: `style.css` cargará después de `styles.css`, por lo que puede sobrescribir reglas.)
+
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Horizontes Convergentes - IA, Océano y Metaverso</title>
+  <!-- Enlazamos el archivo CSS externo -->
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Barra de navegación fija al tope de la página -->
+  <nav>
+    <ul>
+      <!-- Cada enlace apunta a una sección de la misma página mediante su id -->
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#ia">Inteligencia Artificial</a></li>
+      <li><a href="#comercio">IA en el Comercio</a></li>
+      <li><a href="#oceano">El Océano</a></li>
+      <li><a href="#metaverso">Metaverso</a></li>
+    </ul>
+  </nav>
+
+  <!-- Sección de introducción (pantalla inicial) -->
+  <section id="inicio" class="section intro">
+    <h1>La Conexión Inesperada</h1>
+    <!-- Subtítulo o frase que introduce la temática general y conecta los temas -->
+    <p class="subtitle">
+      Explorando nuevos horizontes: desde la Inteligencia Artificial hasta las profundidades del océano y el metaverso.
+    </p>
+    <!-- Indicador visual para invitar al usuario a desplazarse hacia abajo -->
+    <p class="scroll-indicator">&#x2193;</p> <!-- Flecha hacia abajo -->
+  </section>
+
+  <!-- Sección sobre Inteligencia Artificial en general y sus beneficios -->
+  <section id="ia" class="section">
+    <div class="content">
+      <h2>Inteligencia Artificial: Beneficios y Oportunidades</h2>
+      <p>
+        La <strong>Inteligencia Artificial (IA)</strong> está revolucionando el mundo moderno. Desde asistentes virtuales hasta avances médicos, la IA ofrece <em>beneficios increíbles</em> a la sociedad. Nos ayuda a analizar grandes cantidades de datos, automatizar tareas repetitivas y descubrir patrones que los humanos podrían pasar por alto. Gracias a la IA, podemos tomar decisiones más informadas y resolver problemas complejos de formas más rápidas y eficientes. 
+      </p>
+      <p>
+        La IA no solo mejora nuestra vida cotidiana, sino que también potencia sectores enteros de la economía. Por ejemplo, la IA se utiliza en la educación personalizada, en el diagnóstico temprano de enfermedades y en la optimización de sistemas de transporte, entre muchos otros campos. En definitiva, esta tecnología expande los límites de lo que creíamos posible y nos prepara para un futuro lleno de <strong>innovación</strong>. 
+        <!-- Conectamos la narrativa mencionando el siguiente tema (IA en comercio) -->
+        A medida que la IA avanza, también <u>transforma la forma en que hacemos negocios</u> y cómo operan las empresas...
+      </p>
+    </div>
+    <div class="media">
+      <!-- Imagen representativa de IA (colocada a la derecha en pantallas grandes). 
+           Puedes reemplazar el valor de src con otra imagen de tu preferencia relacionada con IA. -->
+      <img src="https://cdn.pixabay.com/photo/2017/12/30/00/03/artificial-intelligence-3048957_1280.jpg" 
+           alt="Representación de la Inteligencia Artificial" />
+    </div>
+  </section>
+
+  <!-- Sección sobre IA aplicada al comercio -->
+  <section id="comercio" class="section">
+    <div class="content">
+      <h2>IA en el Comercio: Transformando los Negocios</h2>
+      <p>
+        En el mundo comercial, la IA se ha convertido en una <strong>aliada clave</strong> para mejorar la eficiencia y la experiencia del cliente. Las tiendas y empresas usan algoritmos de IA para <em>personalizar</em> recomendaciones de productos, gestionar inventarios inteligentemente y hasta predecir tendencias de compra. Un ejemplo cotidiano es cómo las plataformas en línea te sugieren artículos basados en tu historial: esto es la IA trabajando tras bambalinas en el comercio.
+      </p>
+      <p>
+        Además, los <strong>chatbots</strong> y asistentes virtuales impulsados por IA atienden a los clientes las 24 horas, resolviendo dudas y brindando soporte inmediato. En las tiendas físicas, la IA ayuda a optimizar la distribución de productos, detectar patrones de comportamiento de los consumidores y prevenir rupturas de stock. En resumen, la Inteligencia Artificial está <u>redefiniendo la forma de vender y comprar</u>. 
+        <!-- Conectamos con el siguiente tema (el océano) usando la narrativa de exploración -->
+        Así como exploramos nuevas fronteras en los negocios con IA, también existen fronteras inexploradas en nuestro propio planeta, como las profundidades del océano...
+      </p>
+    </div>
+    <div class="media">
+      <!-- Imagen representativa de comercio con IA (tienda futurista, etc). 
+           Puedes reemplazarla por otra imagen/video relacionado al comercio tecnológico. -->
+      <img src="https://cdn.pixabay.com/photo/2024/09/07/20/50/ai-generated-9030580_1280.png" 
+           alt="Comercio impulsado por Inteligencia Artificial" />
+    </div>
+  </section>
+
+  <!-- Sección sobre el Océano, sus misterios y potencial -->
+  <section id="oceano" class="section video-section">
+    <div class="content">
+      <h2>El Océano: Misterios y Potencial Inexplorado</h2>
+      <p>
+        Más del 70% de nuestro planeta está cubierto por océanos, pero conocemos solo una fracción de sus profundidades. El océano es una <strong>frontera misteriosa</strong>, llena de criaturas fascinantes y ecosistemas que podrían contener recursos valiosos y descubrimientos científicos pendientes. Cada expedición submarina revela especies nuevas y paisajes jamás vistos, recordándonos lo <em>poco</em> que aún sabemos.
+      </p>
+      <p>
+        La exploración oceánica es tan desafiante como emocionante. Tecnologías modernas, algunas impulsadas por IA, nos permiten mapear el fondo marino y monitorear la salud de nuestros mares. Descubrir los secretos del océano no solo satisface nuestra curiosidad, sino que también podría ser clave para encontrar nuevas fuentes de energía, alimentos o medicinas. Explorar las profundidades es similar a explorar otros mundos: requiere ingenio, valentía y colaboración. 
+        <!-- Conexión con el siguiente tema (metaverso) mediante la idea de explorar mundos desconocidos -->
+        Y hablando de explorar nuevos mundos, la humanidad no solo se aventura en lo físico, sino también en lo digital con el surgimiento del metaverso...
+      </p>
+    </div>
+    <!-- Video de fondo o embebido que muestre escenas del océano. 
+         Puedes reemplazar el iframe por un <video> local si lo prefieres. -->
+    <div class="media">
+      <!-- Ejemplo de video de YouTube sobre el océano (se carga desde YouTube). 
+           Se puede cambiar el 'src' a otro video o a un archivo de video local si se desea. -->
+      <iframe src="https://www.youtube.com/embed/-_0UoTm4pGI" title="Video del Océano" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <!-- Sección sobre el Metaverso -->
+  <section id="metaverso" class="section">
+    <div class="content">
+      <h2>El Metaverso: Un Nuevo Mundo Virtual</h2>
+      <p>
+        El <strong>metaverso</strong> es una visión de un universo virtual inmersivo donde las personas pueden trabajar, jugar, socializar y crear. Imagina un espacio digital compartido, accesible mediante tecnologías como la realidad virtual y aumentada, donde las fronteras físicas dejan de existir. En el metaverso, uno puede asistir a conciertos, visitar galerías de arte o colaborar con colegas de todo el mundo como si estuvieran en la misma habitación.
+      </p>
+      <p>
+        Grandes empresas tecnológicas y comunidades de desarrolladores están invirtiendo en construir esta nueva realidad. A medida que evoluciona, el metaverso promete oportunidades económicas y creativas: desde nuevos trabajos digitales hasta formas innovadoras de educación y entretenimiento. Este mundo virtual también nos plantea retos, como asegurar la <em>privacidad</em> y la <em>seguridad</em> de sus usuarios. Así, el metaverso se convierte en la siguiente frontera que, al igual que el océano o la IA, nos inspira a <u>explorar sin límites</u> y a conectar nuestras aspiraciones en un solo lugar.
+      </p>
+    </div>
+    <div class="media">
+      <!-- Imagen representativa del Metaverso (personas usando realidad virtual). 
+           Puedes reemplazarla por otra imagen de tu elección relacionada al metaverso. -->
+      <img src="https://cdn.pixabay.com/photo/2021/12/04/19/01/virtual-reality-6845814_1280.jpg" 
+           alt="Personas utilizando gafas de Realidad Virtual en el metaverso" />
+    </div>
+  </section>
+
+  <!-- (Opcional) Pie de página con información adicional -->
+  <!-- <footer>
+    <p>Sitio web creado por [Tu Nombre]. Todos los derechos reservados.</p>
+  </footer> -->
+</body>
+</html>
+```
